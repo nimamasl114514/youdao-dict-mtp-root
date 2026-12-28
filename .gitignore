@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.wpd-cache/
+mtproot-journal.jsonl
+research/
